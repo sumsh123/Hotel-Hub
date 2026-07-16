@@ -255,6 +255,3 @@ Through this project, I practiced:
 
 ---
 
-## Author
-
-Your Name
